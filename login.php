@@ -18,7 +18,7 @@
         session_start();
 
         $usuario = getUsuarioBy($email);
-        if ($usuario) {
+        if ($usuario && password_verify($password, $usuario['password'])) {
 
             $_SESSION['email'] = $email;
 
