@@ -1,0 +1,14 @@
+[
+    {
+        "id": 1,
+        "email": "ana@centro.test",
+        "password": "$2y$10$EUH/iN3x7y3VZq/20qE/WOUBb3TGRtC1629TKz9q5QZqR87H6xVNe",
+        "rol": "admin"
+    },
+      {
+        "id": 2,
+        "email": "pedro@centro.test",
+        "password": "$2y$10$EUH/iN3x7y3VZq/20qE/WOUBb3TGRtC1629TKz9q5QZqR87H6xVNe",
+        "rol": "user"
+    }
+]
