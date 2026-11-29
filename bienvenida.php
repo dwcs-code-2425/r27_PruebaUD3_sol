@@ -20,7 +20,7 @@
     <a href="privada.php" class="btn btn-outline-primary">Mi página privada</a>
 
     <?php
-    setcookie("esNuevoAcceso", "1", time() + 60 * 60 * 24 * 365, "/", "", true); // Cookie válida por 1 año
+    setcookie("esNuevoAcceso", "1", time() + 60 * 60 * 24 * 365, "/", "", false, true); // Cookie válida por 1 año
     ?>
 </body>
 
